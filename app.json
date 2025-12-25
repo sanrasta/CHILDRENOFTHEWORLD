@@ -5,24 +5,47 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
+    "scheme": "storyverse",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#0f172a"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.storyverse.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "StoryVerse needs camera access to scan book covers and display AR experiences.",
+        "NSPhotoLibraryUsageDescription": "StoryVerse needs photo library access to save AR screenshots.",
+        "NSMicrophoneUsageDescription": "StoryVerse needs microphone access for video recording features."
+      }
     },
     "android": {
+      "package": "com.storyverse.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
-      }
+        "backgroundColor": "#0f172a"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "@reactvision/react-viro",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow StoryVerse to access your camera for AR book scanning."
+        }
+      ]
+    ]
   }
 }

@@ -1,0 +1,33 @@
+[
+  {
+    "bookId": "book-001",
+    "title": "The Midnight Garden",
+    "theme": "fantasy-nature",
+    "targetKey": "midnight_garden_cover",
+    "videoKey": "midnight_garden_ar",
+    "physicalWidthMeters": 0.15,
+    "physicalHeightMeters": 0.225,
+    "locale": "en-US"
+  },
+  {
+    "bookId": "book-002",
+    "title": "Ocean Explorers",
+    "theme": "underwater-adventure",
+    "targetKey": "ocean_explorers_cover",
+    "videoKey": "ocean_explorers_ar",
+    "physicalWidthMeters": 0.15,
+    "physicalHeightMeters": 0.225,
+    "locale": "en-US"
+  },
+  {
+    "bookId": "book-003",
+    "title": "Stars Above",
+    "theme": "space-discovery",
+    "targetKey": "stars_above_cover",
+    "videoKey": "stars_above_ar",
+    "physicalWidthMeters": 0.15,
+    "physicalHeightMeters": 0.225,
+    "locale": "en-US"
+  }
+]
+
